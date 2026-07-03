@@ -16,13 +16,13 @@ A simple and reusable Express.js server template with full TypeScript configurat
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/<your-username>/<your-repo-name>.git
+https://github.com/nishantpal30/Server-Templete.git
 ```
 
 ### 2. Navigate to the project
 
 ```bash
-cd <your-repo-name>
+cd "Server-Templete"
 ```
 
 ### 3. Install dependencies
